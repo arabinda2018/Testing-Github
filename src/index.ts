@@ -1,18 +1,20 @@
+let x = 10;
+let name2 = "arabinda";
+console.log(name2);
 
-let x =10;
-
-
-function addition(x:number,y:number):number{
-    return x+y
+// this is a comment
+// this is a dummy commit
+function addition(x: number, y: number): number {
+  return x + y;
 }
-console.log(addition(100,200));
+console.log(addition(100, 200));
 
-function getTrainerName():string{
-    return 'arabinda'
+function getTrainerName(): string {
+  return "arabinda";
 }
-let name =getTrainerName();
+let name = getTrainerName();
 console.log(name);
-function printData():void{
-    console.log("Print user data");
+function printData(): void {
+  console.log("Print user data");
 }
 printData();
